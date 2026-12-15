@@ -13,10 +13,17 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;800&family=Quicksand:wght@700&display=swap" rel="stylesheet">
 <style>
-:root{--m:#d8b4a6;--md:#b98571;--mdd:#9a6a58;--pale:#fff4ef;--bg:#fbf4f0;--line:#f0dcd3;--tx:#3a312e;--sub:#7a6a64;--yel:#fcf69f;--red:#c8553d;--redp:#fdeae4;--ok:#3f9b6b;--okp:#e6f5ec;--lineg:#06c755;--lined:#04a648}
+:root{--m:#222;--md:#222;--mdd:#000;--pale:#f3f3f3;--bg:#fafafa;--line:#222;--tx:#222;--sub:#6b6b6b;--yel:#dfe86a;--red:#c8553d;--redp:#fdeae4;--ok:#3f9b6b;--okp:#e6f5ec;--lineg:#06c755;--lined:#04a648}
 *{box-sizing:border-box}
-html,body{margin:0;background:var(--bg);color:var(--tx)}
-body{font-family:"Noto Sans JP",sans-serif;font-size:15px;line-height:1.85;-webkit-text-size-adjust:100%}
+html{background:var(--bg)}
+body{margin:0;color:var(--tx);font-family:"Noto Sans JP",sans-serif;font-size:15px;line-height:1.85;-webkit-text-size-adjust:100%;background-color:var(--bg);background-image:linear-gradient(#ececec 1px,transparent 1px),linear-gradient(90deg,#ececec 1px,transparent 1px);background-size:22px 22px;background-position:-1px -1px}
+.hero,.card,.chk,.money,.share,.point{border-width:1.5px!important;box-shadow:4px 4px 0 #222}
+.point{border-style:dashed!important;box-shadow:none;background:#fff!important}
+.chk.ok,.chk.ng{box-shadow:4px 4px 0 #222;border-color:#222!important}
+.scr{border-color:#bbb!important}
+.sbtn.line{border:1.5px solid #222;box-shadow:3px 3px 0 #222!important}
+.sbtn.ig{background:#222!important;box-shadow:3px 3px 0 #888!important}
+.more{box-shadow:3px 3px 0 #888!important}
 a{color:inherit}
 .wrap{max-width:520px;margin:0 auto;padding:14px 16px 40px}
 .back{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--md);font-weight:700;text-decoration:none;margin-bottom:12px}
@@ -103,7 +110,7 @@ p{margin:0 0 12px}
 .ph ol{margin:0 0 14px;padding-left:1.3em;font-size:14px}
 
 /* お金を守る */
-.money{background:linear-gradient(140deg,#fff,#fff4ef);border:2px solid var(--line);border-radius:22px;padding:20px 18px 10px;margin-bottom:30px}
+.money{background:#fff;border:2px solid var(--line);border-radius:22px;padding:20px 18px 10px;margin-bottom:30px}
 .money .lead{font-weight:800;font-size:17px;line-height:1.6;text-align:center;margin:0 0 14px}
 .money .lead span{color:var(--md)}
 .hab{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-top:1px dashed var(--line);font-size:14px}
@@ -141,7 +148,7 @@ p{margin:0 0 12px}
 <body>
 <div class="wrap">
 
-<a class="back" href="./"><img src="https://www.skakeilife.com/wp-content/uploads/2026/09/IMG_7109-1-150x150.png" alt="">しんのページにもどる</a>
+<a class="back" href="./"><img src="shin-insta.jpg" alt="">しんのページにもどる</a>
 
 <section class="hero">
   <span class="date">🚨 2026年11月24日　セキュリティ情報</span>
@@ -273,7 +280,7 @@ p{margin:0 0 12px}
   <div class="hab"><span class="e">🔗</span><div><b>メールやSMSのリンクからログインしない</b><small>ブックマークや公式アプリから入るクセをつけよう</small></div></div>
   <p style="font-size:13px;color:var(--sub);margin-top:12px">証券口座の守り方はブログにもまとめてるよ👇</p>
   <a class="blog" href="https://www.skakeilife.com/rakuten-sec-security/" target="_blank" rel="noopener">
-    <img src="https://www.skakeilife.com/wp-content/uploads/2026/11/736b4677ee97c6c0d089e0365dcd6f4b.jpg" alt="" loading="lazy">
+    <img src="https://www.skakeilife.com/wp-content/uploads/2026/12/736b4677ee97c6c0d089e0365dcd6f4b.jpg" alt="" loading="lazy">
     <div><span class="lb">いますぐ</span><div class="tt">楽天証券の情報漏えい、今すぐやる対策3つ</div></div>
   </a>
 </section>
@@ -289,7 +296,7 @@ p{margin:0 0 12px}
 
 <section class="share">
   <div class="prof">
-    <img src="https://www.skakeilife.com/wp-content/uploads/2026/09/IMG_4370-150x150.png" alt="しん">
+    <img src="shin-insta.jpg" alt="しん">
     <p><b>しん</b>｜忙しいママのお金の味方<br>お金を<b>増やす</b>・<b>守る</b>情報を発信中<br>見逃したくない人はフォローしてね😊</p>
   </div>
   <a class="sbtn ig" href="https://www.instagram.com/shin_kakei_life/" target="_blank" rel="noopener">Instagramを見る</a>
