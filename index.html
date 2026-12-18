@@ -112,57 +112,89 @@ a.it:active{transform:translate(2px,2px)}
 .letter .sign{text-align:right;font-weight:900;margin:0;font-size:15px}
 .small{font-size:11px;color:var(--sub);text-align:center;margin:26px 0 0;line-height:1.8}
 @media (max-width:370px){.gift .head .t{font-size:19px}.prof h1{font-size:38px}}
+/* いま見てほしい（季節のガイド） */
+.feat{display:block;text-decoration:none;overflow:hidden;margin-bottom:44px}
+.feat:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--line)}
+.feat img{width:100%;aspect-ratio:1200/630;object-fit:cover;display:block;background:#f2f2f2;border-bottom:1.5px solid var(--line)}
+.feat .fb{padding:14px 16px 18px}
+.feat .ft{font-size:20px;font-weight:900;line-height:1.45;margin:6px 0 4px}
+.feat .fd{font-size:13px;color:var(--sub);line-height:1.75}
+.feat .fgo{display:block;text-align:center;margin-top:14px;font-weight:900;font-size:16px;background:var(--mark);border:1.5px solid var(--line);border-radius:99px;padding:11px;box-shadow:3px 3px 0 var(--line)}
+/* 無料ガイド一覧 */
+.glist{display:grid;gap:12px;margin-bottom:12px}
+.gi{display:flex;align-items:center;gap:12px;text-decoration:none;padding:12px 12px 12px 14px}
+.gi:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--line)}
+.gi .ic{width:48px;height:48px;border-radius:12px;border:1.5px solid var(--line);display:flex;align-items:center;justify-content:center;font-size:26px;flex-shrink:0;background:#fff}
+.gi .gt{font-weight:900;font-size:15.5px;line-height:1.45}
+.gi .gd{font-size:12px;color:var(--sub);line-height:1.6;margin-top:2px}
+.gi.soon{box-shadow:none;border-style:dashed;opacity:.6}
+.gi.soon .arr{display:none}
+.lead{font-size:12.5px;color:var(--sub);text-align:center;margin:0 0 44px}
 </style>
 </head>
 <body>
 <div class="wrap">
 
-<!-- いま見てほしい（緊急のお知らせ）　終わったらこのaタグごと消す -->
-<a class="alert box" href="https://www.skakeilife.com/rakuten-sec-security/" target="_blank" rel="noopener">
-  <span><span class="crow"><span style="font-size:20px;line-height:1" aria-hidden="true">🔒</span><span class="al">🚨 いま見てほしい</span></span><span class="at">楽天証券の口座を守る！<br>スマホ5分でできる<br>今すぐやる必須設定</span><span class="ad">画像つきでマネするだけ・無料で見られるよ</span></span>
-  <span class="arr">→</span>
-</a>
-
-<!-- プロフィール -->
+<!-- プロフィール（短く） -->
 <section class="prof">
   <img class="av" src="shin-insta.jpg" alt="しん">
   <div class="tilt">忙しいママのお金の味方</div>
   <h1>しん</h1>
-  <p class="bio">15年フルタイムで働きながら子育てしてきたママ<br>40代から投資を始めて<b class="mk">資産1,200万円</b>をこえたよ<br>お金の「制度・投資・おトク」をやさしく発信中</p>
-  <div class="chips"><span>40代から投資</span><span>NISA</span><span>おトク情報</span></div>
+  <p class="bio">40代から投資を始めて<b class="mk">資産1,200万円</b>をこえたママ<br>お金の「制度・投資・おトク」をやさしく発信中</p>
 </section>
 
-<!-- 無料プレゼント -->
-<div class="sec"><span class="num">01</span><div><div class="en">PRESENT</div><h2>無料プレゼント</h2></div></div>
+<!-- いま見てほしい（季節ごとに差しかえる） -->
+<div class="sec"><span class="num">01</span><div><div class="en">PICK UP</div><h2>いま見てほしい</h2></div></div>
+<a class="feat box" href="otoshidama.html">
+  <img src="https://www.skakeilife.com/wp-content/uploads/2026/12/otoshidama-guide-2027-pochi.jpg" alt="2027年 お年玉完全ガイド">
+  <div class="fb">
+    <span class="badge">🧧 お年玉</span> <span class="badge new">2027年版</span>
+    <div class="ft">お年玉完全ガイド</div>
+    <div class="fd">千円札を手数料0円で準備する方法・年末年始のATM・キャンペーン比較・相場・予算シミュレーターまで、これ1つでOK</div>
+    <span class="fgo">ガイドを見る →</span>
+  </div>
+</a>
+
+<!-- 無料ガイド一覧（増えたらaタグを足す） -->
+<div class="sec"><span class="num">02</span><div><div class="en">FREE GUIDE</div><h2>無料ガイド</h2></div></div>
+<div class="glist">
+  <a class="gi box" href="otoshidama.html">
+    <span class="ic">🧧</span>
+    <span><span class="gt">お年玉完全ガイド</span><span class="gd" style="display:block">千円札の準備・相場・予算シミュレーター</span></span>
+    <span class="arr">→</span>
+  </a>
+  <div class="gi box soon">
+    <span class="ic">🏥</span>
+    <span><span class="gt">医療費控除 完全ガイド</span><span class="gd" style="display:block">近日公開</span></span>
+    <span class="arr">→</span>
+  </div>
+</div>
+<p class="lead">登録なしで、タップしてすぐ見られるよ</p>
+
+<!-- オプチャ特典 -->
+<div class="sec"><span class="num">03</span><div><div class="en">PRESENT</div><h2>オープンチャット特典</h2></div></div>
 <section class="gift box">
   <div class="head">
     <span class="e">🎁</span>
     <div>
-      <div class="s">しんから</div>
-      <div class="t"><span class="mk">3つ</span>を無料プレゼント</div>
-      <div class="o">お年玉ガイドはすぐ見られる・02と03はLINEオープンチャットで</div>
+      <div class="s">オープンチャット参加で</div>
+      <div class="t"><span class="mk">2つ</span>を無料プレゼント</div>
+      <div class="o">しんのLINEオープンチャット</div>
     </div>
   </div>
   <div class="body">
-    <a class="it hot" href="otoshidama.html">
+    <div class="it hot">
       <div class="no">01</div>
-      <div><span class="badge">🧧 いま見てほしい</span> <span class="badge new">2027年版</span>
-        <div class="t">お年玉完全ガイド</div>
-        <div class="d">千円札を手数料0円で準備する方法・年末年始のATM・キャンペーン比較・相場・予算シミュレーターまで、これ1つでOK</div>
-        <span class="go">オプチャなしで今すぐ見られる →</span></div>
-    </a>
-    <div class="it">
-      <div class="no">02</div>
       <div><span class="badge">👑 大人気</span>
         <div class="t">年末調整 タイプ別診断＆ガイド</div>
         <div class="d">質問に答えるだけで、書く書類と欄がわかるよ　パート・共働き・産休育休中・転職した人など、タイプ別の「やること」つき</div></div>
     </div>
     <div class="it">
-      <div class="no">03</div>
+      <div class="no">02</div>
       <div><div class="t">最新のおトク情報</div>
         <div class="d">あらゆるおトクな情報を一番最初にお知らせしてるよ</div></div>
     </div>
-    <p class="msg">02・03はオープンチャットのノートでお渡ししてるよ<br>参加してすぐ受け取れる🌱</p>
+    <p class="msg">プレゼントはオープンチャットのノートでお渡ししてるよ<br>参加してすぐ受け取れる🌱</p>
     <a class="lbtn" href="https://line.me/ti/g2/98D8plgxvmbHKfUUJGqZ2D1Hkx4DRpJX2_Z1iw" target="_blank" rel="noopener">
       <svg viewBox="0 0 24 24" fill="#fff"><path d="M12 3C6.5 3 2 6.6 2 11c0 3.9 3.5 7.2 8.3 7.9.3.1.8.2.9.5.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.6 1.1-.5 6-3.5 8.2-6.1C21.6 14.3 22 12.7 22 11c0-4.4-4.5-8-10-8z"/></svg>
       ここから受け取る
@@ -171,36 +203,9 @@ a.it:active{transform:translate(2px,2px)}
   </div>
 </section>
 
-<!-- SNS -->
-<div class="sec"><span class="num">02</span><div><div class="en">SNS</div><h2>発信しているところ</h2></div></div>
-<section class="sns">
-  <a class="sc box" href="https://www.instagram.com/shin_kakei_life/" target="_blank" rel="noopener">
-    <span class="arr">→</span>
-    <div class="lg"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#fff" stroke="none"/></svg></div>
-    <div class="nm">Instagram</div>
-    <div class="ds">リールでお金の<br>おトクをサクッと</div>
-  </a>
-  <a class="sc box" href="https://www.threads.com/@shin_kakei_life" target="_blank" rel="noopener">
-    <span class="arr">→</span>
-    <div class="lg"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M16.5 11.2c-.4-2.3-2-3.5-4.3-3.5-2.6 0-4.2 1.9-4.2 4.4S9.8 17 12.2 17c2.2 0 3.6-1.2 3.6-3 0-2.4-2.6-2.9-4.3-2.6-1.6.3-2.3 1.4-2 2.4.4 1.3 2.6 1.4 3.6.3 1-1 1.1-3 1.1-4.6"/><path d="M19.5 7.5C18 4.6 15.4 3 12.1 3 6.8 3 4 6.8 4 12s2.8 9 8.1 9c3.6 0 6.4-1.9 7.4-5"/></svg></div>
-    <div class="nm">Threads</div>
-    <div class="ds">制度やお金の話を<br>テキストで</div>
-  </a>
-  <a class="sc wide box" href="https://www.skakeilife.com/" target="_blank" rel="noopener">
-    <span class="arr">→</span>
-    <div class="lg"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h11a3 3 0 0 1 3 3v11H7a3 3 0 0 1-3-3z"/><path d="M8 9h6M8 13h6"/></svg></div>
-    <div><div class="nm">しんブログ</div>
-    <div class="ds">始め方を画像つきでくわしく</div></div>
-  </a>
-</section>
-
 <!-- お得記事 -->
-<div class="sec"><span class="num">03</span><div><div class="en">PICK UP</div><h2>今月のおトク記事</h2></div></div>
+<div class="sec"><span class="num">04</span><div><div class="en">BLOG</div><h2>今月のおトク記事</h2></div></div>
 <div class="posts">
-  <a class="pc box" href="otoshidama.html">
-    <img src="https://www.skakeilife.com/wp-content/uploads/2026/12/otoshidama-guide-2027-pochi.jpg" alt="" loading="lazy">
-    <div class="pt"><span class="lb">お年玉</span><br>2027年 お年玉完全ガイド　千円札を手数料0円で準備する方法も</div>
-  </a>
   <a class="pc box" href="https://www.skakeilife.com/rakuten-sec-security/" target="_blank" rel="noopener">
     <img src="https://www.skakeilife.com/wp-content/uploads/2026/12/736b4677ee97c6c0d089e0365dcd6f4b.jpg" alt="" loading="lazy">
     <div class="pt"><span class="lb">いますぐ</span><br>楽天証券の情報漏えい、今すぐやる対策3つ</div>
@@ -223,6 +228,29 @@ a.it:active{transform:translate(2px,2px)}
   </a>
 </div>
 <p class="hint">← 横にスライドしてね →</p>
+
+<!-- SNS -->
+<div class="sec"><span class="num">05</span><div><div class="en">SNS</div><h2>発信しているところ</h2></div></div>
+<section class="sns">
+  <a class="sc box" href="https://www.instagram.com/shin_kakei_life/" target="_blank" rel="noopener">
+    <span class="arr">→</span>
+    <div class="lg"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#fff" stroke="none"/></svg></div>
+    <div class="nm">Instagram</div>
+    <div class="ds">リールでお金の<br>おトクをサクッと</div>
+  </a>
+  <a class="sc box" href="https://www.threads.com/@shin_kakei_life" target="_blank" rel="noopener">
+    <span class="arr">→</span>
+    <div class="lg"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M16.5 11.2c-.4-2.3-2-3.5-4.3-3.5-2.6 0-4.2 1.9-4.2 4.4S9.8 17 12.2 17c2.2 0 3.6-1.2 3.6-3 0-2.4-2.6-2.9-4.3-2.6-1.6.3-2.3 1.4-2 2.4.4 1.3 2.6 1.4 3.6.3 1-1 1.1-3 1.1-4.6"/><path d="M19.5 7.5C18 4.6 15.4 3 12.1 3 6.8 3 4 6.8 4 12s2.8 9 8.1 9c3.6 0 6.4-1.9 7.4-5"/></svg></div>
+    <div class="nm">Threads</div>
+    <div class="ds">制度やお金の話を<br>テキストで</div>
+  </a>
+  <a class="sc wide box" href="https://www.skakeilife.com/" target="_blank" rel="noopener">
+    <span class="arr">→</span>
+    <div class="lg"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h11a3 3 0 0 1 3 3v11H7a3 3 0 0 1-3-3z"/><path d="M8 9h6M8 13h6"/></svg></div>
+    <div><div class="nm">しんブログ</div>
+    <div class="ds">始め方を画像つきでくわしく</div></div>
+  </a>
+</section>
 
 <!-- はじめまして -->
 <section class="letter box">
