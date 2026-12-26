@@ -148,9 +148,9 @@ details p{font-size:13.5px;margin:6px 0 0}
 <div class="box card">
   <p>医療費控除は「10万円をこえたら」って思われがちだけど<br><span class="mk"><b>所得が200万円未満の人は「所得の5％」</b></span>をこえればOKなんだよ😳</p>
   <h3>例：年収200万円のパートさん</h3>
-  <div class="ex"><div>年収<b>200万</b></div><div class="eq">→</div><div>所得<b>132万</b></div><div class="eq">→</div><div>×5％で<b>6.6万</b></div></div>
-  <p>医療費が<b>6.6万円</b>をこえていれば対象になるかも✨</p>
-  <p class="note">※「年収」と「所得」はちがうよ　お給料の人は、年収から給与所得控除（最低65万円）を引いたのが所得<br>※控除できるのは最高200万円まで</p>
+  <div class="ex"><div>年収<b>200万</b></div><div class="eq">→</div><div>所得<b>126万</b></div><div class="eq">→</div><div>×5％で<b>6.3万</b></div></div>
+  <p>医療費が<b>6.3万円</b>をこえていれば対象になるかも✨</p>
+  <p class="note">※「年収」と「所得」はちがうよ　お給料の人は、年収から給与所得控除（最低74万円）を引いたのが所得<br>※控除できるのは最高200万円まで</p>
   <h3>戻ってくるお金の計算はこう</h3>
   <p style="font-size:14px">（払った医療費 − 保険などで戻ったお金）− 10万円 または 所得の5％<br>＝<b>医療費控除の金額</b><br>これに税率をかけた分の税金が軽くなるよ</p>
 </div>
@@ -256,8 +256,8 @@ details p{font-size:13.5px;margin:6px 0 0}
   var rate=5;
   function num(id){var v=document.getElementById(id).value.replace(/[^0-9.]/g,'');return v?parseFloat(v)*10000:0}
   function yen(n){return Math.max(0,Math.round(n)).toLocaleString('ja-JP')}
-  function kyuyoKojo(s){ // 給与所得控除（令和7年分以降）
-    if(s<=1900000)return Math.min(s,650000);
+  function kyuyoKojo(s){ // 給与所得控除（令和8・9年分）
+    if(s<=2200000)return Math.min(s,740000);
     if(s<=3600000)return s*0.3+80000;
     if(s<=6600000)return s*0.2+440000;
     if(s<=8500000)return s*0.1+1100000;
