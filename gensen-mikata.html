@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>源泉徴収票の見方（2026年分）｜しん</title>
+<meta name="description" content="お悩みを選ぶと、源泉徴収票の見るマスが光って、次にやることがわかるよ　数字の入力なし">
+<meta property="og:title" content="源泉徴収票、見るのはここだけ"><meta property="og:description" content="お悩みを選ぶと、見るマスが光るよ"><meta property="og:type" content="article"><meta property="og:image" content="https://shin-kakei.github.io/shin-insta.jpg"><meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌱</text></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#222;--sub:#5f5f5f;--mark:#dfe86a;--pale:#f1f5b9}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font-family:"Noto Sans JP","Hiragino Sans",sans-serif;font-size:15px;line-height:1.7;background:#fafafa;-webkit-text-size-adjust:100%}
+.wrap{max-width:520px;margin:0 auto;padding:22px 14px 48px}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid #8a9a00;outline-offset:2px}
+.no{display:inline-block;background:var(--ink);color:#fff;font-weight:700;font-size:12.5px;padding:2px 14px;transform:rotate(-2deg)}
+h1{font-size:27px;line-height:1.4;margin:12px 0 4px}
+h2{font-size:18px;line-height:1.5;margin:28px 0 10px;scroll-margin-top:10px}
+h2 i{font-style:normal;display:inline-block;background:var(--ink);color:#fff;border-radius:50%;width:26px;height:26px;line-height:26px;text-align:center;font-size:14px;margin-right:8px}
+.lead{margin:0;color:var(--sub)}
+.mk{background:linear-gradient(transparent 60%,var(--mark) 60%);font-weight:700}
+.safe{display:inline-block;background:var(--pale);border-radius:8px;padding:3px 10px;font-size:13px;margin-top:10px}
+/* お悩みボタン */
+.ns{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ns button{background:#fff;border:1.5px solid var(--ink);border-radius:14px;box-shadow:3px 3px 0 var(--ink);padding:10px 8px;font-weight:700;line-height:1.45;min-height:84px}
+.ns button span{display:block;font-size:24px;line-height:1.3}
+.ns button:last-child{grid-column:1/3;min-height:0}
+.ns button:last-child span{display:inline;margin-right:6px}
+.ns button[aria-pressed=true]{background:var(--mark);box-shadow:1px 1px 0 var(--ink);transform:translate(2px,2px)}
+/* 票 */
+.hyo{background:#fff;border:1.5px solid var(--ink);padding:10px 7px 12px}
+.hyo .ti{text-align:center;font-weight:700;font-size:13px;margin-bottom:7px}
+.r{display:flex;border:1px solid #777;border-bottom:0}
+.r.last{border-bottom:1px solid #777}
+.c{flex:1 1 0;min-width:0;border:0;border-right:1px solid #777;background:#fff;padding:3px 2px 4px;text-align:center;font-size:10px;line-height:1.3;min-height:52px;display:flex;flex-direction:column;justify-content:space-between;position:relative;border-radius:0}
+.c:last-child{border-right:0}
+.c b{font-size:11.5px;font-weight:700;min-height:16px;letter-spacing:-.02em}
+.c.w2{flex-grow:2}.c.w3{flex-grow:3}
+div.c{color:#767676;background:#f6f6f6}
+.c.low{min-height:38px}div.c.low{min-height:24px}
+.c.sel{box-shadow:inset 0 0 0 2px var(--ink)}
+.c.on{background:var(--mark);box-shadow:inset 0 0 0 2.5px var(--ink);z-index:1}
+.c.on:before{content:"ここ";position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;font-size:10px;font-weight:700;border-radius:99px;padding:1px 8px;line-height:1.5;white-space:nowrap}
+@media (prefers-reduced-motion:no-preference){.c.on{animation:p 1s ease-in-out 3}@keyframes p{50%{background:#fff}}}
+.cap{font-size:12px;color:var(--sub);margin:6px 0 0}
+/* ふきだし */
+.bal{display:flex;gap:10px;align-items:center;margin:12px 0;scroll-margin-top:10px}
+.bal img{width:70px;height:70px;flex:none}
+.bal div{border:1.5px solid var(--ink);border-radius:14px;padding:10px 13px;background:#fff;flex:1;min-width:0}
+.bal b.n{display:block}
+/* 質問と答え */
+.qa{background:#fff;border:1.5px solid var(--ink);border-radius:16px;padding:14px;margin-top:14px}
+.qa p{margin:0 0 8px}
+.q{font-weight:700;font-size:16px}
+.ops{display:grid;gap:9px}
+.ops button{background:#fff;border:1.5px solid var(--ink);border-radius:99px;padding:10px 12px;font-weight:700;min-height:46px}
+.ops button:active{background:var(--mark)}
+.ans{background:var(--mark);border-radius:12px;padding:12px;text-align:center;font-weight:700;font-size:18px;line-height:1.5;margin-bottom:10px}
+.next{background:var(--pale);border-radius:12px;padding:11px 13px;margin:12px 0}
+.next>b:first-child{display:inline-block;background:var(--ink);color:#fff;font-size:12px;border-radius:99px;padding:1px 12px;margin-bottom:5px}
+.btn{display:block;width:100%;text-align:center;background:var(--mark);border:1.5px solid var(--ink);border-radius:99px;box-shadow:3px 3px 0 var(--ink);padding:11px;font-weight:700;color:var(--ink);text-decoration:none;margin:12px 0}
+.btn.s{background:#fff}
+.back{background:none;border:0;text-decoration:underline;padding:8px 0;font-size:14px}
+.small{font-size:12.5px;color:var(--sub);line-height:1.65}
+.qa p.small{margin:8px 0 0}
+/* 図 */
+.eq{display:flex;align-items:center;justify-content:center;gap:7px;margin:12px 0;text-align:center;line-height:1.35}
+.eq div{border:1.5px solid var(--ink);border-radius:10px;padding:6px 8px;font-size:11.5px}
+.eq div b{display:block;font-size:17px}
+.eq div.y{background:var(--mark)}
+.band{display:flex;margin:12px 0 4px;border:1.5px solid var(--ink);border-radius:10px;overflow:hidden;text-align:center;font-size:12px;line-height:1.4;font-weight:700}
+.band div{padding:8px 3px;border-right:1.5px solid var(--ink);color:#6b6b6b}
+.band div:last-child{border:0}
+.band div.y{background:var(--mark);color:var(--ink)}
+.qa ul,.box ul{margin:4px 0;padding-left:1.2em}
+.box{background:#fff;border:1.5px solid var(--ink);border-radius:14px;padding:12px 16px}
+</style></head><body><div class="wrap">
+
+<span class="no">2026年（令和8年）分</span>
+<h1>源泉徴収票<br><span class="mk">見るのはここだけ</span></h1>
+<p class="lead">全部読まなくて大丈夫<br>お悩みを選ぶと、見るマスが光るよ</p>
+<span class="safe">🔒 数字の入力なし　どこにも送られないよ</span>
+
+<h2><i>1</i>気になるのはどれ？</h2>
+<div class="ns" id="ns">
+<button type="button" data-n="modoru" aria-pressed="false"><span>💰</span>税金って戻る？</button>
+<button type="button" data-n="iryo" aria-pressed="false"><span>🏥</span>医療費控除は使える？</button>
+<button type="button" data-n="fuyo" aria-pressed="false"><span>👛</span>配偶者の扶養に<br>入ってる？</button>
+<button type="button" data-n="jumin" aria-pressed="false"><span>🏠</span>住民税はかかる？</button>
+<button type="button" data-n="yameta" aria-pressed="false"><span>💼</span>途中でやめた・かけもちした</button>
+</div>
+
+<h2 id="h2"><i>2</i><span id="h2t">票とくらべて見てね</span></h2>
+<div class="hyo" id="hyo">
+<div class="ti">令和8年分　給与所得の源泉徴収票</div>
+<div class="r"><div class="c w3 low">住所</div><div class="c w2 low">氏名</div></div>
+<div class="r">
+<button type="button" class="c" data-c="shiharai">支払金額<b>2,400,000</b></button>
+<button type="button" class="c" data-c="go">給与所得<br>控除後の金額<b>1,600,000</b></button>
+<button type="button" class="c" data-c="kei">所得控除の額<br>の合計額<b>1,400,000</b></button>
+<button type="button" class="c" data-c="zei">源泉<br>徴収税額<b>10,200</b></button></div>
+<div class="r">
+<button type="button" class="c" data-c="hai">控除対象<br>配偶者の有無<b></b></button>
+<button type="button" class="c" data-c="haik">配偶者（特別）控除の額<b></b></button>
+<button type="button" class="c" data-c="fu">控除対象<br>扶養親族等の数<b></b></button>
+<button type="button" class="c" data-c="ko">16歳未満<br>扶養親族の数<b></b></button></div>
+<div class="r">
+<button type="button" class="c" data-c="sha">社会保険料等<br>の金額<b>360,000</b></button>
+<button type="button" class="c" data-c="sei">生命保険料の<br>控除額<b></b></button>
+<button type="button" class="c" data-c="ji">地震保険料の<br>控除額<b></b></button>
+<button type="button" class="c" data-c="ju">住宅借入金等<br>特別控除の額<b></b></button></div>
+<div class="r"><button type="button" class="c low" data-c="teki">（摘要）<b></b></button></div>
+<div class="r"><div class="c w3 low">保険料や住宅ローンの内訳など</div><button type="button" class="c w2 low" data-c="kiso">基礎控除の額<b>1,040,000</b></button></div>
+<div class="r"><div class="c low">扶養している家族の名前</div></div>
+<div class="r"><div class="c low">未成年者など</div><button type="button" class="c low" data-c="otsu">乙欄<b></b></button><button type="button" class="c w2 low" data-c="chu">中途就・退職<b></b></button><div class="c low">生年月日</div></div>
+<div class="r last"><button type="button" class="c low" data-c="kaisha">支払者<b>（お給料を払った会社）</b></button></div>
+</div>
+<p class="cap">※数字は年収240万円の仮の例　マスは一部まとめているよ</p>
+
+<div class="bal" id="bal" aria-live="polite"><img id="face" src="gensen-b07-koredayo.png" alt="しん"><div id="say">白いマスを押すと、意味がわかるよ</div></div>
+<div id="qa" aria-live="polite"></div>
+
+<h2>この票、いつもらえる？</h2>
+<div class="box"><ul>
+<li>会社から<b>1月末ごろまで</b>にもらえる（12月の給与明細といっしょのことも）</li>
+<li>途中でやめた会社の分は、<b style="display:inline-block">やめてから1か月以内</b></li>
+<li>紙じゃなく、スマホやパソコンで見る会社もある</li>
+<li>届かないときは、まず会社に聞いてみてね</li></ul></div>
+
+<div class="bal"><img src="gensen-b01-nikkori.png" alt="しん"><div>病院代が多かった人は<br>次は医療費控除ガイドを見てみてね</div></div>
+<a class="btn" href="https://shin-kakei.github.io/iryouhi.html">🏥 医療費控除ガイドを見る</a>
+<a class="btn s" href="./">しんのページへもどる</a>
+
+<p class="small">※2026年12月27日時点の、国税庁などの情報をもとにした一般的な目安だよ<br>※2026年（令和8年）分の票で、収入がお給料だけの人向け　ほかの年は金額がちがうよ<br>※税金の個別の相談には答えられないから、くわしいことは税務署か税理士さん、住民税は市区町村に確認してね<br>参考：<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1800.htm" target="_blank" rel="noopener">国税庁 パート収入と税金</a>　<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2030.htm" target="_blank" rel="noopener">国税庁 還付申告</a>　<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1120.htm" target="_blank" rel="noopener">国税庁 医療費控除</a></p>
+</div>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+var G='https://shin-kakei.github.io/iryouhi.html';
+// マスの意味
+var C={
+shiharai:['支払金額','1年間のお給料とボーナスの合計<br>税金や保険料が引かれる前だから、手取りより多いの'],
+go:['給与所得控除後の金額','「所得」と呼ばれる金額<br>支払金額から、働く人の経費みたいな分を引いたもの<br>年末調整をした人だけ数字が入るよ'],
+kei:['所得控除の額の合計額','基礎控除や社会保険料など、税金を軽くしてくれる控除の合計<br>年末調整をした人だけ数字が入るよ'],
+zei:['源泉徴収税額','2026年分の所得税として引かれた金額<br>0円なら、所得税は払っていないってこと'],
+hai:['控除対象配偶者の有無','この票の人が、配偶者控除の対象になる配偶者がいると「有」に○がつくの'],
+haik:['配偶者（特別）控除の額','配偶者控除か配偶者特別控除で引かれた金額<br>配偶者の票で見ることが多いマスだよ'],
+fu:['控除対象扶養親族等の数','扶養控除などの対象になっている家族の人数<br>配偶者は入らないよ'],
+ko:['16歳未満扶養親族の数','16歳未満の扶養家族の人数<br>所得税の扶養控除はないけど、人数は書かれるの'],
+sha:['社会保険料等の金額','お給料から引かれた健康保険や年金、雇用保険などの合計<br>iDeCoの掛金を年末調整で出した人は、掛金も入るよ'],
+sei:['生命保険料の控除額','年末調整で出した生命保険のハガキの分<br>払った金額じゃなくて、控除された金額だよ'],
+ji:['地震保険料の控除額','年末調整で出した地震保険のハガキの分'],
+ju:['住宅借入金等特別控除の額','住宅ローン控除で安くなった税金の金額'],
+teki:['摘要','会社からのメモ欄<br>途中で入社した人は、前の会社のお給料などがここに書かれることがあるの'],
+kiso:['基礎控除の額','所得に合わせて引いてもらえる控除<br>2026年分は、お給料だけで年収475万円くらいまでの人なら104万円だよ'],
+otsu:['乙欄','○があると、年末調整をしていない会社のお給料ってこと<br>かけもちの2か所めでよく見るよ'],
+chu:['中途就・退職','2026年の途中で入社したり、やめたりした人に○と日付がつくよ'],
+kaisha:['支払者','お給料を払った会社の名前と住所<br>確定申告のときに入力するよ']};
+function next(t){return '<div class="next"><b>次にやること</b><br>'+t+'</div>'}
+function eq(a){return '<div class="eq">'+a.map(function(x,i){return (i?'<span>'+x[0]+'</span>':'')+'<div'+(x[3]?' class="y"':'')+'>'+x[1]+'<b>'+x[2]+'</b></div>'}).join('')+'</div>'}
+function band(a,on){return '<div class="band">'+a.map(function(x,i){return '<div style="flex:'+x[1]+'"'+(i===on?' class="y"':'')+'>'+x[0]+'</div>'}).join('')+'</div>'}
+var guide='<a class="btn" href="'+G+'#sim">🏥 1分診断シミュレーションへ</a>';
+var etax='<a class="btn s" href="https://www.keisan.nta.go.jp/" target="_blank" rel="noopener">国税庁 確定申告書等作成コーナー</a>';
+var kikan='<p class="small">※税金を戻してもらうだけの申告は、2027年1月1日から5年間できるよ</p>';
+var FB=[['136万円<br>以下',3],['136万円超〜<br>207万円以下',3],['207万円<br>超',2]];
+var fnote='<p class="small">※収入がお給料だけで、配偶者の合計所得が1,000万円以下のとき<br>※健康保険や年金の扶養は、税金とは別のルール　配偶者の会社に確認してね</p>';
+var JB=[['119万円<br>以下',3],['119万円超〜<br>178万円以下',3],['178万円<br>超',2]];
+var jnote='<p class="small">※住民税がかからない年収は、市区町村や家族の人数でちがうよ　119万円より低い地域もあるから、近い人は市区町村に確認してね</p>';
+// 画面：on=光るマス q=質問 o=[ボタン,行き先] / a=答え
+var S={
+modoru:{on:['zei'],q:'光っているマスの数字は？',o:[['0円','m0'],['数字が入ってる','m1']]},
+m0:{on:['zei'],f:'b01-nikkori',a:'所得税の戻りはなし',b:'<p>引かれた所得税が0円だから、申告しても戻る分がないの<br>所得税の払いすぎもないから安心してね</p>'+next('票は捨てずに保管しておこう<br>かけもちした人は、もう1枚の票も見てみてね')+'<p class="small">※住民税がかかる人は、医療費などを申告すると住民税が安くなることがあるよ</p>'},
+m1:{on:['go'],q:'じゃあ、となりで光ったマスは？',o:[['数字が入ってる','m2'],['空っぽ','m3']]},
+m2:{on:['zei','go'],f:'b07-koredayo',a:'年末調整はすんでるよ',b:'<p>さらに戻るかもしれないのは、こんな人</p><ul><li>家族の分も合わせて、病院代が多かった</li><li>ふるさと納税をして、ワンストップを出していない</li><li>保険料のハガキを出し忘れた</li></ul>'+next('当てはまる人は確定申告<br>病院代が多かった人は、まず診断してみてね')+guide+etax+kikan},
+m3:{on:['zei','go'],f:'b05-kirakira',a:'確定申告で戻るかも',b:'<p>空っぽなら、年末調整をしていないみたい<br>所得税が多めに引かれたままかもしれないの</p>'+next('2026年にもらった票を全部そろえて、確定申告の画面に数字を入れてみよう')+etax+'<p class="small">※計算すると、戻るんじゃなくて足りない分を払うこともあるよ　かけもちの人はとくに注意してね</p>'+kikan},
+iryo:{on:['zei'],q:'まず、光っているマスの数字は？',o:[['0円','i0'],['数字が入ってる','i1']]},
+i0:{on:['zei'],f:'b08-komatta',a:'自分の申告だと<br>所得税は戻らない',b:'<p>所得税を払っていないから、戻る分がないの<br>でも、あきらめるのはまだ早いよ</p>'+next('家族の中で、病院代を払っていて、所得税も払っている人の票を見てみよう<br>いっしょに生活している家族の分は、払った人がまとめて申告できるよ')+'<a class="btn" href="'+G+'#family">👨‍👩‍👧 家族でまとめるコツを見る</a><p class="small">※所得税が0円でも住民税がかかる人は、申告すると住民税が安くなることがあるよ</p>'},
+i1:{on:['go'],q:'次に光ったマスの数字は？',o:[['200万円より少ない','i2'],['200万円以上','i3'],['空っぽ','i4']]},
+i2:{on:['go'],f:'b05-kirakira',a:'10万円いかなくても<br>使えるかも',b:'<p>このマスの<span class="mk">5％</span>をこえた分が対象になるの</p>'+eq([['','上の例のマス','160万円'],['×5％','こえればOK','8万円',1]])+next('1年分の病院代を足して、くらべてみよう<br>保険などで戻ったお金は引いてね')+guide+kikan},
+i3:{on:['go'],f:'b07-koredayo',a:'10万円をこえた分が対象',b:'<p>家族の分や、通院の電車代も足せるよ</p>'+eq([['','例　病院代','13万円'],['−10万円','控除の金額','3万円',1]])+next('1年分の病院代を足してみよう<br>保険などで戻ったお金は引いてね')+guide+'<p class="small">※3万円がそのまま戻るわけじゃなくて、3万円に税率をかけた分の税金が安くなるよ</p>'+kikan},
+i4:{on:['shiharai'],f:'b07-koredayo',a:'支払金額で調べられるよ',b:'<p>空っぽなのは、年末調整をしていないから<br>いま光っている「支払金額」を使うよ</p>'+next('診断の①に、支払金額を入れてみよう<br>票が2枚以上ある人は、全部足してね')+guide+kikan},
+fuyo:{on:['shiharai'],q:'自分の票の、光っているマスは？',o:[['136万円以下','f0'],['136万円超〜207万円以下','f1'],['207万円超','f2']]},
+f0:{on:['hai','haik'],f:'b05-kirakira',a:'配偶者控除の対象になりそう',b:band(FB,0)+next('配偶者の票を見せてもらって、光っている2つのマスを確認<br>「有」に○と、控除の額が入っていればOK')+'<p>入っていないときは、配偶者の会社に聞いてみてね<br>会社で直せないときは、配偶者が確定申告で入れられるよ</p>'+fnote},
+f1:{on:['haik'],f:'b07-koredayo',a:'配偶者特別控除の<br>対象になりそう',b:band(FB,1)+'<p>169万円以下なら、引いてもらえる金額は配偶者控除と同じ<br>169万円をこえると、少しずつ減っていくの</p>'+next('配偶者の票を見せてもらって、光っているマスに金額が入っているか確認')+'<p>入っていないときは、配偶者の会社に聞いてみてね<br>会社で直せないときは、配偶者が確定申告で入れられるよ</p>'+fnote},
+f2:{on:['shiharai'],f:'b01-nikkori',a:'税金の扶養からは<br>はずれる金額',b:band(FB,2)+'<p>配偶者控除も、配偶者特別控除も対象外になるの</p>'+next('配偶者の票の「配偶者（特別）控除の額」を見て、金額が入っていたら配偶者の会社に相談しよう')+fnote},
+jumin:{on:['shiharai'],q:'光っているマスの数字は？',o:[['119万円以下','j0'],['119万円超〜178万円以下','j1'],['178万円超','j2']]},
+j0:{on:['shiharai'],f:'b01-nikkori',a:'所得税も住民税も<br>かからない見込み',b:band(JB,0)+next('「源泉徴収税額」のマスも見てみよう<br>数字が入っていたら、確定申告で戻るかも')+jnote},
+j1:{on:['shiharai'],f:'b07-koredayo',a:'所得税は0円、住民税は<br>かかる見込み',b:band(JB,1)+'<p>2026年分の住民税は、2027年6月ごろからかかるよ</p>'+next('「源泉徴収税額」のマスも見てみよう<br>数字が入っていたら、確定申告で戻るかも')+jnote},
+j2:{on:['shiharai','zei'],f:'b07-koredayo',a:'所得税も住民税も<br>かかる可能性あり',b:band(JB,2)+'<p>社会保険料などの控除が多いと、178万円をこえても所得税が0円のことがあるの</p>'+next('光っている「源泉徴収税額」を見てみよう<br>数字が入っている人は、病院代が多ければ医療費控除も調べてみてね')+guide+jnote},
+yameta:{on:['chu','teki'],q:'2026年の働き方は？',o:[['やめて、年末は働いていない','y0'],['やめて、別の会社に入った','y1'],['同時にかけもちした','y2']]},
+y0:{on:['zei'],f:'b05-kirakira',a:'確定申告で戻るかも',b:'<p>年末調整を受けていないから、所得税が多めに引かれたままかもしれないの</p>'+next('光っている「源泉徴収税額」に数字があれば、確定申告の画面に入れてみよう<br>0円なら所得税の戻りはなし')+etax+kikan},
+y1:{on:['teki'],f:'b07-koredayo',a:'新しい会社の票の<br>「摘要」を見てね',b:'<p>前の会社の名前とお給料がのっていれば、まとめて年末調整ずみ</p>'+next('のっていないときは、2枚の票を用意して、まず新しい会社に確認<br>まとめて計算されていなければ、確定申告の画面に2枚とも入れてみよう')+etax},
+y2:{on:['go','otsu'],f:'b08-komatta',a:'票を全部そろえてね',b:'<p>「給与所得控除後の金額」が空っぽの票は、年末調整をしていない分<br>足した金額が<span class="mk">20万円をこえる</span>と、確定申告が必要なことが多いの</p>'+next('空っぽの票の「支払金額」を足してみよう<br>2027年の確定申告は2月16日〜3月15日')+etax+'<p class="small">※例外もあるから、くわしくは<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1900.htm" target="_blank" rel="noopener">国税庁の説明</a>を見てね</p>'}
+};
+var hist=[],cells=document.querySelectorAll('button.c');
+function say(h,f){$('say').innerHTML=h;$('face').src='gensen-'+(f||'b07-koredayo')+'.png'}
+function names(a){return a.map(function(k){return '「'+C[k][0]+'」'}).join('と')}
+function light(a){cells.forEach(function(c){c.classList.remove('sel');c.classList.toggle('on',a.indexOf(c.dataset.c)>-1)})}
+function show(k,noscroll){var s=S[k],h='';light(s.on);
+if(s.q){h='<p class="q">'+s.q+'</p><div class="ops">'+s.o.map(function(o){return '<button type="button" data-go="'+o[1]+'">'+o[0]+'</button>'}).join('')+'</div>';
+say('見るのは<b>'+names(s.on)+'</b>'+(k==='yameta'?'だけど、先に働き方を教えてね':'<br>'+C[s.on[0]][1]))}
+else{h='<div class="ans">'+s.a+'</div>'+s.b;say('見るマスは<b>'+names(s.on)+'</b>だよ',s.f)}
+if(hist.length>1)h+='<button type="button" class="back" data-back="1">← ひとつ前にもどる</button>';
+if(!s.q)h+=(hist.length>1?'　':'')+'<button type="button" class="back" data-top="1">ほかのお悩みを見る</button>';
+$('qa').innerHTML='<div class="qa">'+h+'</div>';
+if(!noscroll)$(s.q?'h2':'bal').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}
+$('ns').onclick=function(e){var b=e.target.closest('button');if(!b)return;
+[].forEach.call(this.children,function(x){x.setAttribute('aria-pressed',x===b)});
+$('h2t').textContent='光ったマスを見てね';hist=[b.dataset.n];show(b.dataset.n)};
+$('qa').onclick=function(e){var b=e.target.closest('button');if(!b)return;
+if(b.dataset.go){hist.push(b.dataset.go);show(b.dataset.go)}
+else if(b.dataset.back){hist.pop();show(hist[hist.length-1])}
+else if(b.dataset.top){$('ns').scrollIntoView({behavior:'smooth',block:'center'})}};
+$('hyo').onclick=function(e){var b=e.target.closest('button.c');if(!b)return;
+cells.forEach(function(c){c.classList.toggle('sel',c===b)});
+var c=C[b.dataset.c];say('<b class="n">'+c[0]+'</b>'+c[1])};
+})();
+</script></body></html>
