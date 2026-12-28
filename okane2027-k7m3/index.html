@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>2027年 お金の予定表｜しんからのお年玉</title>
+<meta property="og:title" content="しんからのお年玉🧧"><meta property="og:description" content="家計簿をつけなくても使える、2027年 お金の予定表">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27><text y=%27.9em%27 font-size=%2790%27>🧧</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&family=Outfit:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#222;--sub:#666;--grid:#ececec;--mark:#dfe86a}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;color:var(--ink);font:15px/1.8 "Noto Sans JP",sans-serif;-webkit-text-size-adjust:100%;background:#fafafa linear-gradient(var(--grid) 1px,transparent 1px) -1px -1px/22px 22px;background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px)}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible,textarea:focus-visible{outline:3px solid #8a9500;outline-offset:2px}
+.wrap{max-width:520px;margin:0 auto;padding:22px 16px 60px}
+.box{background:#fff;border:1.5px solid var(--ink);border-radius:18px;box-shadow:4px 4px 0 var(--ink)}
+.tilt{display:inline-block;background:var(--ink);color:#fff;font-weight:700;font-size:13px;padding:3px 14px;transform:rotate(-3deg)}
+.mk{background:linear-gradient(transparent 62%,var(--mark) 62%)}
+.note{font-size:12px;color:var(--sub);line-height:1.7;margin:10px 0 0}
+/* ポチ袋 */
+#open{position:fixed;inset:0;z-index:9;background:#fafafa;background-image:inherit;background-size:22px 22px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;transition:opacity .45s}
+#open.bye{opacity:0;pointer-events:none}
+#open h2{margin:0;font-size:22px;font-weight:900;text-align:center;line-height:1.5}
+.pochi{position:relative;width:172px;height:262px;border:0;background:none;padding:0}
+.card0{position:absolute;left:14px;right:14px;top:16px;height:210px;background:var(--mark);border:1.5px solid var(--ink);border-radius:8px;padding-top:12px;font-weight:900;line-height:1.4;text-align:center;transition:transform .7s cubic-bezier(.3,1.3,.5,1)}
+.bag{position:absolute;inset:26px 0 0;background:#fff;border:1.5px solid var(--ink);border-radius:8px;box-shadow:5px 5px 0 var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px}
+.bag img{width:92px;height:92px;border-radius:50%;border:1.5px solid var(--ink)}
+.bag b{font-size:19px;letter-spacing:.2em;margin-right:-.2em}
+.flap{position:absolute;left:0;right:0;top:26px;height:44px;background:#d9534f;border:1.5px solid var(--ink);border-radius:8px 8px 0 0;transform-origin:top;transition:transform .35s}
+#open h2{transition:opacity .25s}#open.go h2{opacity:0}.go .flap{transform:rotateX(180deg)}.go .card0{transform:translateY(-92px)}
+.obtn{background:var(--ink);color:#fff;border:0;border-radius:99px;font-weight:900;padding:11px 30px}
+/* 本体 */
+.hero{text-align:center;margin:6px 0 24px}.hero h1{font-size:32px;font-weight:900;line-height:1.3;margin:14px 0 0}
+.hero p{font-size:14px;margin:10px 0 0}
+h2.s{font-size:19px;font-weight:900;margin:36px 0 10px;border-bottom:1.5px solid var(--ink);padding-bottom:4px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{background:#fff;border:1.5px solid var(--ink);border-radius:99px;font-weight:700;font-size:13.5px;padding:6px 13px}
+.chips button[aria-pressed=true]{background:var(--mark)}
+.chips button:disabled{opacity:1;cursor:default}
+.months{display:grid;grid-template-columns:repeat(6,1fr);gap:7px}
+.months button{background:#fff;border:1.5px solid var(--ink);border-radius:12px;padding:6px 0 5px;font:700 19px/1.2 Outfit,sans-serif;min-height:54px}
+.months small{display:block;font:700 10.5px/1.3 "Noto Sans JP";color:var(--sub)}
+.months button[aria-pressed=true]{background:var(--ink);color:#fff}.months button[aria-pressed=true] small{color:#fff}
+.mon{margin-top:16px;padding:16px}
+.mh{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:4px}.mh b{font-size:22px;font-weight:900}.mh span{font-size:12.5px;font-weight:700;color:var(--sub)}
+.ev{display:flex;gap:12px;padding:14px 0;border-top:1px solid #ddd}
+.ck{flex:none;width:30px;height:30px;margin-top:2px;border:1.5px solid var(--ink);border-radius:8px;background:#fff;font-weight:900;line-height:1;padding:0;color:transparent}
+.ck[aria-pressed=true]{background:var(--mark);color:var(--ink)}
+.ev .dt{font-weight:700;font-size:13px}.ev .t{font-weight:900;font-size:16px;line-height:1.5}.ev .x{font-size:13.5px;line-height:1.75}
+.tag{display:inline-block;border:1.5px solid var(--ink);border-radius:5px;font-size:11px;font-weight:700;line-height:1.5;padding:0 6px;margin-left:6px}
+.tag.end{background:var(--ink);color:#fff}.tag.new{background:var(--mark)}
+.ev a{font-weight:700;font-size:13.5px}.done .t{text-decoration:line-through;color:var(--sub)}
+.memo label{font-weight:900;font-size:14px;display:block;border-top:1px solid #ddd;padding-top:12px}
+textarea{width:100%;min-height:66px;border:1.5px solid var(--ink);border-radius:10px;padding:8px 10px;font:16px/1.6 "Noto Sans JP",sans-serif;resize:vertical;background:#fff;color:var(--ink)}
+.cal{padding:16px}.cal p{margin:0 0 10px;font-size:14px}
+.cal a{display:flex;justify-content:space-between;border:1.5px solid var(--ink);border-radius:12px;padding:9px 13px;margin-top:8px;font-weight:700;text-decoration:none;color:inherit}
+.cal a:active{background:var(--mark)}
+details{margin-top:12px;font-size:13.5px}summary{font-weight:900;cursor:pointer}
+.sign{text-align:center;font-weight:700;margin-top:40px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<div id="open"><h2>あけましておめでとう🎍<br>しんからのお年玉だよ</h2>
+<button class="pochi" id="pochi" aria-label="ポチ袋を開ける"><span class="card0">2027年<br>お金の予定表</span><span class="bag"><img src="shin-insta.jpg" alt=""><b>お年玉</b></span><span class="flap"></span></button>
+<button class="obtn" id="obtn">タップして開ける</button></div>
+<div class="wrap">
+<header class="hero"><span class="tilt">家計簿つけなくてOK</span><h1>2027年<br><span class="mk">お金の予定表</span></h1><p>もらえる、払う、しめきりを1年分まとめたよ<br>月に1回のぞくだけで大丈夫🌱</p></header>
+<h2 class="s" style="margin-top:0">うちに関係あるのはどれ？</h2>
+<div class="chips" id="chips"></div><p class="note">タップでえらぶと、その予定だけ出てくるよ</p>
+<h2 class="s">見たい月をタップ</h2><div class="months" id="months"></div>
+<section class="box mon"><div class="mh"><b id="mt"></b><span id="mc" aria-live="polite"></span></div><div id="list"></div>
+<div class="memo"><label for="memo">わが家メモ</label><textarea id="memo" placeholder="例：車検、保険の更新、誕生日、旅行"></textarea></div></section>
+<h2 class="s">スマホのカレンダーに入れる</h2>
+<div class="box cal"><p>1回入れておけば、前の日の朝9時ごろにお知らせが届くよ📅<br>入れたいものだけタップしてね</p><div id="ics"></div>
+<details><summary>うまく入らないとき</summary><p style="margin:6px 0 0">LINEやインスタの中で開いていると入らないことがあるよ　右上か右下のメニューから、SafariやChromeで開きなおしてね<br>「〇月ごろ」の予定は、目安の日に入るよ<br>お知らせの時間はスマホの設定で変わることがあるよ<br>同じものを2回入れると、予定が2つになることがあるので注意</p></details></div>
+<h2 class="s">使う前に読んでね</h2>
+<p class="note" style="margin:0">・2026年12月27日に調べた内容だよ　制度や日にちは変わることがあるので、最後は公式や自治体、会社の案内で確認してね<br>・優待は内容の変更や廃止、株価が下がることもあるよ　特定の株をすすめるものではないよ<br>・チェックとメモは、このスマホのブラウザだけに保存されるよ　しんには見えないし、ブラウザのデータを消すと消えるよ<br>・個別の税金や投資の相談にはお答えできません</p>
+<p class="sign">2027年もよろしくね☺️<br>しん</p>
+</div>
+<script>
+(function(){
+var E=[{"c": "base", "d": "2027-01-01", "l": "1/1から", "t": "医療費控除などの「戻る申告」が出せる", "x": "2026年分で税金が戻る人の申告（還付申告）は、2月を待たなくてOK　5年間出せるよ", "k": "in", "u": ["https://shin-kakei.github.io/iryouhi.html", "医療費控除ガイド"], "i": "base01-01-0"}, {"c": "kids", "d": "2027-01-01", "l": "1/1から", "t": "お年玉の準備と使いみち", "x": "相場や千円札の準備はガイドにまとめてるよ", "k": "", "u": ["https://shin-kakei.github.io/otoshidama.html", "お年玉ガイド"], "i": "kids01-01-0"}, {"c": "kids", "d": "2027-01-01", "l": "1月から", "t": "こどもNISAがスタート", "x": "0〜17歳が対象　年60万円まで　小学6年生の12月までは原則引き出せない（そのあとは本人の教育費・生活費ならOK）ので、使う時期を考えてから", "k": "new", "u": ["https://www.skakeilife.com/kodomo-nisa/", "こどもNISAの記事"], "i": "kids01-01-1"}, {"c": "invest", "d": "2027-01-01", "l": "1月から", "t": "NISAの枠が新しくなる", "x": "2027年分の枠が使えるよ　つみたての金額を変えたい人は見なおしどき", "k": "new", "u": null, "i": "invest01-01-0"}, {"c": "base", "d": "2027-01-10", "l": "1/10（日）", "t": "ふるさと納税ワンストップの申請", "x": "2026年に寄付した分のしめきり　原則1/10必着　日曜なので1/12（火）までOKの自治体もあるけど、早めに出すと安心", "k": "end", "u": null, "i": "base01-10-0"}, {"c": "car", "d": "2027-01-15", "l": "1月のうちに", "t": "車検と自動車保険の月をメモ", "x": "車検証と保険証券を見て、下の「わが家メモ」に書いておくと急な出費にあわてないよ", "k": "", "u": null, "i": "car01-15-0"}, {"c": "yutai", "d": "2027-01-27", "l": "1/27（水）", "t": "1月優待の権利付き最終日", "x": "月末が基準の優待は、この日までに買って持っておくと対象　20日などが基準の会社は日にちが違うよ", "k": "", "u": null, "i": "yutai01-27-0"}, {"c": "base", "d": "2027-01-31", "l": "1月末ごろ", "t": "源泉徴収票をしまっておく", "x": "申告やふるさと納税の上限を調べるときに使うよ　写真に撮っておくのも◎", "k": "", "u": null, "i": "base01-31-0"}, {"c": "kids", "d": "2027-02-10", "l": "2/10（水）", "t": "児童手当が入る", "x": "12月・1月の2か月分　自治体によって日にちが違うこともあるよ", "k": "in", "u": null, "i": "kids02-10-0"}, {"c": "base", "d": "2027-02-16", "l": "2/16（火）", "t": "確定申告スタート", "x": "2026年分の受付は3/15まで　スマホでも出せるよ", "k": "", "u": null, "i": "base02-16-0"}, {"c": "yutai", "d": "2027-02-24", "l": "2/24（水）", "t": "2月優待の権利付き最終日", "x": "スーパーや外食の優待が多めの月　月末が基準の優待は、この日までに買って持っておくと対象　20日などが基準の会社は日にちが違うよ", "k": "", "u": null, "i": "yutai02-24-0"}, {"c": "base", "d": "2027-03-01", "l": "3/1（月）", "t": "病院の薬、一部が高くなる", "x": "市販でも似た薬が買えるもの（ロキソニンやアレグラなど）は、薬代の4分の1が追加でかかるよ　18歳になった年度末までの子どもや、がん・難病の治療などは対象外", "k": "new", "u": null, "i": "base03-01-0"}, {"c": "base", "d": "2027-03-15", "l": "3/15（月）", "t": "確定申告のしめきり", "x": "申告が必要な人はこの日まで　ワンストップが間に合わなかったふるさと納税も、申告すれば控除を受けられるよ", "k": "end", "u": null, "i": "base03-15-0"}, {"c": "house", "d": "2027-03-15", "l": "3/15（月）", "t": "住宅ローン控除 1年目の申告", "x": "2026年に入居した人は、1年目だけ確定申告が必要", "k": "end", "u": null, "i": "house03-15-0"}, {"c": "yutai", "d": "2027-03-29", "l": "3/29（月）", "t": "3月優待の権利付き最終日", "x": "1年でいちばん優待が多い月　月末が基準の優待は、この日までに買って持っておくと対象　20日などが基準の会社は日にちが違うよ", "k": "", "u": null, "i": "yutai03-29-0"}, {"c": "base", "d": "2027-04-01", "l": "4/1（木）", "t": "食料品の消費税が1％に", "x": "8％から1％に　2年間の予定で、外食とお酒は対象外だよ", "k": "new", "u": null, "i": "base04-01-0"}, {"c": "kids", "d": "2027-04-09", "l": "4/9（金）", "t": "児童手当が入る", "x": "2月・3月の2か月分　自治体によって日にちが違うこともあるよ", "k": "in", "u": null, "i": "kids04-09-0"}, {"c": "kids", "d": "2027-04-10", "l": "4月ごろ", "t": "就学援助・授業料支援の申請", "x": "給食費や学用品、高校の授業料の支援は、申請しないともらえないことが多いよ　学校からの案内をチェック", "k": "end", "u": null, "i": "kids04-10-0"}, {"c": "house", "d": "2027-04-20", "l": "4〜6月ごろ", "t": "固定資産税の通知が届く", "x": "届く月としめきりは自治体で違うよ　年4回払いか一括かを選べるところが多い", "k": "out", "u": null, "i": "house04-20-0"}, {"c": "yutai", "d": "2027-04-27", "l": "4/27（火）", "t": "4月優待の権利付き最終日", "x": "月末が基準の優待は、この日までに買って持っておくと対象　20日などが基準の会社は日にちが違うよ", "k": "", "u": null, "i": "yutai04-27-0"}, {"c": "base", "d": "2027-05-10", "l": "5月ごろ", "t": "戻ってくるお金の入金チェック", "x": "確定申告をした人は、還付金が入ったか通帳やアプリで確認　時期は出した日や方法で変わるよ", "k": "in", "u": null, "i": "base05-10-0"}, {"c": "base", "d": "2027-05-20", "l": "5月のうちに", "t": "公金受取口座を登録しておく", "x": "秋からの「働く人への支援金」は、登録しておくと申請なしで受け取れる予定　マイナポータルで登録できるよ", "k": "", "u": null, "i": "base05-20-0"}, {"c": "yutai", "d": "2027-05-27", "l": "5/27（木）", "t": "5月優待の権利付き最終日", "x": "月末が基準の優待は、この日までに買って持っておくと対象　20日などが基準の会社は日にちが違うよ", "k": "", "u": null, "i": "yutai05-27-0"}, {"c": "car", "d": "2027-05-31", "l": "5/31（月）", "t": "自動車税・軽自動車税のしめきり", "x": "ほとんどの地域は5月末　通知書の日付を見てね", "k": "out", "u": null, "i": "car05-31-0"}, {"c": "kids", "d": "2027-06-10", "l": "6/10（木）", "t": "児童手当が入る", "x": "4月・5月の2か月分　自治体によって日にちが違うこともあるよ", "k": "in", "u": null, "i": "kids06-10-0"}, {"c": "base", "d": "2027-06-15", "l": "6月ごろ", "t": "住民税の通知をチェック", "x": "ふるさと納税をした人は、控除がちゃんと入っているか見てね　捨てずにとっておこう", "k": "", "u": null, "i": "base06-15-0"}, {"c": "yutai", "d": "2027-06-28", "l": "6/28（月）", "t": "6月優待の権利付き最終日", "x": "月末が基準の優待は、この日までに買って持っておくと対象　20日などが基準の会社は日にちが違うよ", "k": "", "u": null, "i": "yutai06-28-0"}, {"c": "part", "d": "2027-06-30", "l": "6月末", "t": "今年の収入を半分チェック", "x": "1月からのお給料を足してみよう　扶養のなかで働きたい人は、年末にあわてないための中間チェック", "k": "", "u": null, "i": "part06-30-0"}, {"c": "base", "d": "2027-07-01", "l": "7月のどこかで", "t": "サブスクと保険を見なおす", "x": "半年に1回だけでOK　使っていないサブスクを1つやめるだけでも固定費が軽くなるよ", "k": "", "u": null, "i": "base07-01-0"}, {"c": "yutai", "d": "2027-07-28", "l": "7/28（水）", "t": "7月優待の権利付き最終日", "x": "月末が基準の優待は、この日までに買って持っておくと対象　20日などが基準の会社は日にちが違うよ", "k": "", "u": null, "i": "yutai07-28-0"}, {"c": "base", "d": "2027-08-01", "l": "8/1（日）", "t": "高額療養費が変わる予定", "x": "医療費が高くなったときの自己負担の区分が細かくなる予定　入院や手術の予定がある人は、加入している健康保険で確認してね", "k": "new", "u": null, "i": "base08-01-0"}, {"c": "kids", "d": "2027-08-10", "l": "8/10（火）", "t": "児童手当が入る", "x": "6月・7月の2か月分　自治体によって日にちが違うこともあるよ", "k": "in", "u": null, "i": "kids08-10-0"}, {"c": "yutai", "d": "2027-08-27", "l": "8/27（金）", "t": "8月優待の権利付き最終日", "x": "スーパーや外食の優待が多めの月　月末が基準の優待は、この日までに買って持っておくと対象　20日などが基準の会社は日にちが違うよ", "k": "", "u": null, "i": "yutai08-27-0"}, {"c": "base", "d": "2027-09-15", "l": "9月のどこかで", "t": "ふるさと納税の上限を調べる", "x": "年末にあわてないように、源泉徴収票を見ながらシミュレーション　年収が変わりそうなら少なめに", "k": "", "u": null, "i": "base09-15-0"}, {"c": "yutai", "d": "2027-09-28", "l": "9/28（火）", "t": "9月優待の権利付き最終日", "x": "3月の次に優待が多い月　月末が基準の優待は、この日までに買って持っておくと対象　20日などが基準の会社は日にちが違うよ", "k": "", "u": null, "i": "yutai09-28-0"}, {"c": "base", "d": "2027-10-01", "l": "秋ごろ", "t": "働く人に最大2万7,000円の支援金", "x": "給与の年収が56万〜480万円くらいの人が目安で、パートも入るよ　169万〜280万円だと満額　16歳未満の子ども1人につき5,000円プラス　税金や社会保険料、配偶者の収入の条件もあるから、市区町村の案内を見てね", "k": "in", "u": ["https://www.cas.go.jp/jp/seisaku/shouhizei_zeigakukoujo/index.html", "内閣官房の説明"], "i": "base10-01-0"}, {"c": "part", "d": "2027-10-01", "l": "10/1（金）", "t": "社会保険の対象が広がる", "x": "従業員36人以上の会社に広がるよ（今は51人以上）　週20時間以上などの条件に合うと加入　会社に早めに聞いておこう", "k": "new", "u": null, "i": "part10-01-0"}, {"c": "kids", "d": "2027-10-08", "l": "10/8（金）", "t": "児童手当が入る", "x": "8月・9月の2か月分　自治体によって日にちが違うこともあるよ", "k": "in", "u": null, "i": "kids10-08-0"}, {"c": "base", "d": "2027-10-15", "l": "10月ごろ", "t": "保険料控除のハガキをとっておく", "x": "生命保険や地震保険のハガキ（証明書）は年末調整で使うよ　届いたら1か所にまとめよう", "k": "", "u": null, "i": "base10-15-0"}, {"c": "house", "d": "2027-10-20", "l": "10〜11月ごろ", "t": "住宅ローンの残高証明書をチェック", "x": "2年目からは年末調整で使うよ　会社に出す前になくさないようにね", "k": "", "u": null, "i": "house10-20-0"}, {"c": "yutai", "d": "2027-10-27", "l": "10/27（水）", "t": "10月優待の権利付き最終日", "x": "月末が基準の優待は、この日までに買って持っておくと対象　20日などが基準の会社は日にちが違うよ", "k": "", "u": null, "i": "yutai10-27-0"}, {"c": "part", "d": "2027-11-01", "l": "11月のはじめ", "t": "今年の収入の見込みを出す", "x": "残り2か月のシフトを決める前に、1年の合計を予想してね", "k": "", "u": null, "i": "part11-01-0"}, {"c": "base", "d": "2027-11-10", "l": "11月ごろ", "t": "年末調整の書類を出す", "x": "しめきりは会社ごとに違うよ　控除の書き忘れに注意", "k": "end", "u": ["https://www.skakeilife.com/nenmatsu-chosei-guide/", "年末調整ガイド（2026年版）"], "i": "base11-10-0"}, {"c": "yutai", "d": "2027-11-26", "l": "11/26（金）", "t": "11月優待の権利付き最終日", "x": "月末が基準の優待は、この日までに買って持っておくと対象　20日などが基準の会社は日にちが違うよ", "k": "", "u": null, "i": "yutai11-26-0"}, {"c": "kids", "d": "2027-12-10", "l": "12/10（金）", "t": "児童手当が入る", "x": "10月・11月の2か月分　自治体によって日にちが違うこともあるよ", "k": "in", "u": null, "i": "kids12-10-0"}, {"c": "invest", "d": "2027-12-28", "l": "12/28（火）", "t": "日本株を2027年のNISA枠で買える最終日", "x": "この日までに買えた分が2027年の枠になる見込み　投資信託はもっと早いことが多いので、12月上旬に証券会社で確認", "k": "end", "u": null, "i": "invest12-28-0"}, {"c": "yutai", "d": "2027-12-28", "l": "12/28（火）", "t": "12月優待の権利付き最終日", "x": "月末が基準の優待は、この日までに買って持っておくと対象　20日などが基準の会社は日にちが違うよ", "k": "", "u": null, "i": "yutai12-28-0"}, {"c": "base", "d": "2027-12-31", "l": "12/31（金）", "t": "ふるさと納税 2027年分のしめきり", "x": "支払いまで終わらせてね　ぎりぎりは混むので中旬までが安心", "k": "end", "u": null, "i": "base12-31-0"}, {"c": "base", "d": "2027-12-31", "l": "12/31（金）", "t": "医療費のレシートをまとめる", "x": "1月から12月に払った分が対象　家族の分も合わせてみてね", "k": "", "u": ["https://shin-kakei.github.io/iryouhi.html", "医療費控除ガイド"], "i": "base12-31-1"}],C=[["base", "🌱", "みんな共通"], ["kids", "🧒", "児童手当・学校"], ["house", "🏠", "持ち家"], ["car", "🚗", "車"], ["part", "👛", "パート"], ["invest", "📈", "NISA"], ["yutai", "🎁", "株主優待"]],K='shinOkane2027',S={cats:['base'],done:{},memo:{}};
+try{S=Object.assign(S,JSON.parse(localStorage.getItem(K)||'{}'))}catch(e){}
+function save(){try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}}
+var $=function(i){return document.getElementById(i)},n=new Date(),M=n.getFullYear()===2027?n.getMonth()+1:1;
+var T={end:'しめきり',new:'2027年に変わる','in':'もらえる・戻る',out:'払う'};
+function pick(m){return E.filter(function(e){return +e.d.slice(5,7)===m&&S.cats.indexOf(e.c)>-1})}
+function draw(){
+ $('chips').innerHTML=C.map(function(c){return '<button data-c="'+c[0]+'" aria-pressed="'+(S.cats.indexOf(c[0])>-1)+'"'+(c[0]==='base'?' disabled':'')+'>'+c[1]+' '+c[2]+'</button>'}).join('');
+ var h='';for(var m=1;m<13;m++){var p=pick(m),left=p.filter(function(e){return !S.done[e.i]}).length;h+='<button data-m="'+m+'" aria-pressed="'+(m===M)+'" aria-label="'+m+'月">'+m+'<small>'+(p.length?(left?left+'件':'完了'):'なし')+'</small></button>'}
+ $('months').innerHTML=h;var p=pick(M);$('mt').textContent=M+'月';
+ $('mc').textContent=p.length?'できた '+p.filter(function(e){return S.done[e.i]}).length+' / '+p.length:'';
+ $('list').innerHTML=p.map(function(e){var d=!!S.done[e.i];return '<div class="ev'+(d?' done':'')+'"><button class="ck" data-i="'+e.i+'" aria-pressed="'+d+'" aria-label="'+e.t+'をチェック">✓</button><div><div class="dt">'+e.l+(e.k?'<span class="tag '+e.k+'">'+T[e.k]+'</span>':'')+'</div><div class="t">'+e.t+'</div><div class="x">'+e.x+'</div>'+(e.u?'<a href="'+e.u[0]+'" target="_blank" rel="noopener">'+e.u[1]+' →</a>':'')+'</div></div>'}).join('')||'<p>この月の予定はないよ　ゆっくりしてね☕️</p>';
+ $('memo').value=S.memo[M]||'';
+ $('ics').innerHTML=C.filter(function(c){return S.cats.indexOf(c[0])>-1}).map(function(c){return '<a href="'+c[0]+'.ics"><span>'+c[1]+' '+c[2]+'</span><span>入れる →</span></a>'}).join('');
+}
+$('chips').onclick=function(e){var b=e.target.closest('button');if(!b||b.disabled)return;var c=b.dataset.c,i=S.cats.indexOf(c);i>-1?S.cats.splice(i,1):S.cats.push(c);save();draw();$('chips').querySelector('[data-c='+c+']').focus()};
+$('months').onclick=function(e){var b=e.target.closest('button');if(b){M=+b.dataset.m;draw();$('months').querySelector('[data-m="'+M+'"]').focus()}};
+$('list').onclick=function(e){var b=e.target.closest('.ck');if(b){var i=b.dataset.i;S.done[i]?delete S.done[i]:S.done[i]=1;save();draw();$('list').querySelector('[data-i="'+i+'"]').focus()}};
+$('memo').oninput=function(){S.memo[M]=this.value;save()};
+if(S.opened)$('open').hidden=true;
+function op(){var o=$('open');if(o.classList.contains('go'))return;o.classList.add('go');S.opened=1;save();setTimeout(function(){o.classList.add('bye')},1300);setTimeout(function(){o.hidden=true},1800)}
+$('pochi').onclick=$('obtn').onclick=op;draw();
+})();
+</script></body></html>
